@@ -1,0 +1,199 @@
+/* ============================================================
+   Dental Alba — estilos
+   EDITA AQUÍ: cambia estos colores y toda la página se actualiza.
+   ============================================================ */
+:root {
+  --principal: #0e7c9c;      /* azul del consultorio */
+  --principal-oscuro: #0a5d77;
+  --fondo: #ffffff;
+  --fondo-suave: #eef7fa;    /* fondo de secciones alternas */
+  --texto: #1d2b30;
+  --texto-suave: #5a6d72;
+  --borde: #d7e6eb;
+  --radio: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+  line-height: 1.55;
+}
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 5vw;
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--borde);
+}
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--principal-oscuro);
+  text-decoration: none;
+}
+.menu { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; }
+.menu a { color: var(--texto); text-decoration: none; font-weight: 600; }
+.menu a:hover { color: var(--principal); }
+
+/* ---------- Botones ---------- */
+.boton {
+  display: inline-block;
+  background: var(--principal);
+  color: #fff !important;
+  border: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.boton:hover { background: var(--principal-oscuro); }
+.boton-claro {
+  background: transparent;
+  color: var(--principal-oscuro) !important;
+  border: 2px solid var(--principal);
+}
+.boton-chico { padding: 0.5rem 1rem; }
+
+/* ---------- Portada ---------- */
+.portada {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 5vw;
+  background: linear-gradient(135deg, var(--fondo-suave), #ffffff);
+}
+.etiqueta {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--principal);
+  margin: 0 0 0.5rem;
+}
+.portada h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.12; margin: 0 0 1rem; }
+.portada-sub { font-size: 1.15rem; color: var(--texto-suave); margin: 0 0 1.6rem; }
+.portada-botones { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.portada-dato { color: var(--texto-suave); font-weight: 600; margin: 0; }
+.portada-arte { position: relative; min-height: 260px; }
+.circulo {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(14, 124, 156, 0.18);
+}
+.circulo-grande { width: 230px; height: 230px; font-size: 6.5rem; right: 12%; top: 0; }
+.circulo-chico { width: 90px; height: 90px; font-size: 2.4rem; right: 62%; top: 165px; }
+
+/* ---------- Secciones ---------- */
+.seccion { padding: 3.2rem 5vw; max-width: 1100px; margin: 0 auto; }
+.seccion-suave {
+  background: var(--fondo-suave);
+  max-width: none;
+}
+.seccion-suave > * { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.seccion h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin: 0 0 0.4rem; }
+.seccion-sub { color: var(--texto-suave); margin: 0 0 1.4rem; }
+
+/* ---------- Filtros y tarjetas ---------- */
+.filtros { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
+.filtro {
+  border: 2px solid var(--borde);
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--texto);
+}
+.filtro.activo { background: var(--principal); border-color: var(--principal); color: #fff; }
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.tarjeta {
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.3rem;
+  background: #fff;
+}
+.tarjeta h3 { margin: 0 0 0.4rem; }
+.tarjeta p { margin: 0; color: var(--texto-suave); }
+.tarjeta .precio {
+  margin-top: 0.9rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--principal-oscuro);
+}
+.tarjeta.oculta { display: none; }
+
+/* ---------- Pasos y preguntas ---------- */
+.pasos { padding-left: 1.3rem; display: grid; gap: 0.7rem; font-size: 1.05rem; }
+details {
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.8rem;
+  background: #fff;
+}
+summary { font-weight: 700; cursor: pointer; }
+details p { color: var(--texto-suave); margin: 0.6rem 0 0; }
+
+/* ---------- Formulario ---------- */
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.4rem;
+}
+.formulario label { display: grid; gap: 0.35rem; font-weight: 700; }
+.formulario input,
+.formulario select,
+.formulario textarea {
+  font: inherit;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  width: 100%;
+}
+.ancho-completo { grid-column: 1 / -1; }
+.formulario-botones { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+.aviso-copiado { color: var(--principal-oscuro); font-weight: 700; margin: 0; }
+
+/* ---------- Pie ---------- */
+.pie {
+  padding: 2rem 5vw;
+  text-align: center;
+  border-top: 1px solid var(--borde);
+}
+.pie p { margin: 0.2rem 0; }
+.pie-nota { color: var(--texto-suave); font-size: 0.9rem; }
+
+/* ---------- Celular ---------- */
+@media (max-width: 720px) {
+  .portada { grid-template-columns: 1fr; padding-top: 2.4rem; }
+  .portada-arte { min-height: 200px; }
+  .circulo-grande { width: 170px; height: 170px; font-size: 4.8rem; right: 22%; }
+  .circulo-chico { top: 130px; right: 68%; }
+  .formulario { grid-template-columns: 1fr; }
+  .menu a:not(.boton) { display: none; } /* en celular solo queda el botón de cita */
+}

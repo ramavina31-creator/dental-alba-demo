@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- EDITA AQUÍ: título que se ve en la pestaña del navegador -->
+  <title>Dental Alba — Consultorio de odontología</title>
+  <meta name="description" content="Consultorio dental ficticio de demostración: tratamientos, precios de ejemplo y agenda de cita por WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="encabezado">
+    <!-- EDITA AQUÍ: nombre del consultorio -->
+    <a class="logo" href="#inicio">🦷 Dental Alba</a>
+    <nav class="menu">
+      <a href="#tratamientos">Tratamientos</a>
+      <a href="#primera-visita">Primera visita</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="boton boton-chico" href="#cita">Agendar cita</a>
+    </nav>
+  </header>
+
+  <!-- ===== PORTADA (HERO) ===== -->
+  <section class="portada" id="inicio">
+    <div class="portada-texto">
+      <p class="etiqueta">Consultorio de odontología</p>
+      <!-- EDITA AQUÍ: frase principal -->
+      <h1>Tu sonrisa, cuidada sin dolor y sin prisas</h1>
+      <p class="portada-sub">Valoración clara, precios explicados antes de empezar y seguimiento por WhatsApp.</p>
+      <div class="portada-botones">
+        <a class="boton" href="#cita">Quiero una cita</a>
+        <a class="boton boton-claro" href="#tratamientos">Ver tratamientos</a>
+      </div>
+      <!-- EDITA AQUÍ: horario y zona -->
+      <p class="portada-dato">Lun a Sáb · 9:00 a 19:00 · Iztapalapa, CDMX</p>
+    </div>
+    <div class="portada-arte" aria-hidden="true">
+      <div class="circulo circulo-grande">🦷</div>
+      <div class="circulo circulo-chico">✨</div>
+    </div>
+  </section>
+
+  <!-- ===== TRATAMIENTOS ===== -->
+  <section class="seccion" id="tratamientos">
+    <h2>Tratamientos</h2>
+    <p class="seccion-sub">Precios de ejemplo para la demo. Filtra por tipo:</p>
+
+    <div class="filtros">
+      <button class="filtro activo" data-filtro="todos">Todos</button>
+      <button class="filtro" data-filtro="preventivo">Preventivo</button>
+      <button class="filtro" data-filtro="estetica">Estética</button>
+      <button class="filtro" data-filtro="correctivo">Correctivo</button>
+    </div>
+
+    <div class="tarjetas">
+      <!-- EDITA AQUÍ: cada tarjeta es un tratamiento.
+           Para agregar uno nuevo, copia una tarjeta completa y cambia
+           el nombre, la descripción, el precio y el data-categoria. -->
+      <article class="tarjeta" data-categoria="preventivo">
+        <h3>Limpieza dental</h3>
+        <p>Retiro de sarro y pulido para encías sanas.</p>
+        <p class="precio">desde $450</p>
+      </article>
+
+      <article class="tarjeta" data-categoria="preventivo">
+        <h3>Valoración y radiografía</h3>
+        <p>Revisión completa con plan de tratamiento explicado.</p>
+        <p class="precio">desde $250</p>
+      </article>
+
+      <article class="tarjeta" data-categoria="estetica">
+        <h3>Blanqueamiento</h3>
+        <p>Aclara el tono de tus dientes en una sesión.</p>
+        <p class="precio">desde $1,800</p>
+      </article>
+
+      <article class="tarjeta" data-categoria="estetica">
+        <h3>Carillas</h3>
+        <p>Mejora forma y color de los dientes frontales.</p>
+        <p class="precio">desde $3,500 c/u</p>
+      </article>
+
+      <article class="tarjeta" data-categoria="correctivo">
+        <h3>Resinas</h3>
+        <p>Repara caries con material del color del diente.</p>
+        <p class="precio">desde $600</p>
+      </article>
+
+      <article class="tarjeta" data-categoria="correctivo">
+        <h3>Endodoncia</h3>
+        <p>Salva un diente dañado y quita el dolor de raíz.</p>
+        <p class="precio">desde $2,800</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== PRIMERA VISITA ===== -->
+  <section class="seccion seccion-suave" id="primera-visita">
+    <h2>Tu primera visita, paso a paso</h2>
+    <ol class="pasos">
+      <li><strong>Agenda por WhatsApp.</strong> Eliges día y hora en el formulario de abajo.</li>
+      <li><strong>Valoración.</strong> Revisamos tu boca y, si hace falta, tomamos radiografía.</li>
+      <li><strong>Plan y precio claros.</strong> Te explicamos opciones antes de empezar.</li>
+      <li><strong>Seguimiento.</strong> Te escribimos después para saber cómo sigues.</li>
+    </ol>
+  </section>
+
+  <!-- ===== PREGUNTAS FRECUENTES ===== -->
+  <section class="seccion" id="preguntas">
+    <h2>Preguntas frecuentes</h2>
+
+    <!-- EDITA AQUÍ: cada <details> es una pregunta. Copia uno para agregar otra. -->
+    <details>
+      <summary>¿La valoración tiene costo?</summary>
+      <p>En esta demo cuesta $250 e incluye radiografía. Un consultorio real pondría aquí su política.</p>
+    </details>
+    <details>
+      <summary>¿Aceptan pagos a meses?</summary>
+      <p>Texto de ejemplo: sí, en tratamientos mayores a $3,000 con tarjetas participantes.</p>
+    </details>
+    <details>
+      <summary>¿Qué hago si tengo dolor fuerte?</summary>
+      <p>Escríbenos por WhatsApp y buscamos el espacio más cercano el mismo día.</p>
+    </details>
+  </section>
+
+  <!-- ===== FORMULARIO DE CITA ===== -->
+  <section class="seccion seccion-suave" id="cita">
+    <h2>Agenda tu cita</h2>
+    <p class="seccion-sub">Llena tus datos y la página arma el mensaje listo para WhatsApp.</p>
+
+    <form id="formulario-cita" class="formulario">
+      <label>
+        Tu nombre
+        <input type="text" id="campo-nombre" placeholder="Ej. Ana López" required>
+      </label>
+      <label>
+        Tratamiento
+        <select id="campo-tratamiento">
+          <option>Limpieza dental</option>
+          <option>Valoración y radiografía</option>
+          <option>Blanqueamiento</option>
+          <option>Carillas</option>
+          <option>Resinas</option>
+          <option>Endodoncia</option>
+          <option>Otro / no sé</option>
+        </select>
+      </label>
+      <label>
+        Día que prefieres
+        <input type="date" id="campo-dia">
+      </label>
+      <label>
+        Hora que prefieres
+        <input type="time" id="campo-hora">
+      </label>
+
+      <label class="ancho-completo">
+        Mensaje que se enviará
+        <textarea id="vista-mensaje" rows="4" readonly></textarea>
+      </label>
+
+      <div class="formulario-botones ancho-completo">
+        <button type="button" class="boton" id="boton-copiar">Copiar mensaje</button>
+        <!-- EDITA AQUÍ: cambia el número de WhatsApp en script.js (variable NUMERO_WHATSAPP) -->
+        <a class="boton boton-claro" id="boton-whatsapp" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+      </div>
+      <p class="aviso-copiado ancho-completo" id="aviso-copiado" hidden>Mensaje copiado ✅</p>
+    </form>
+  </section>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="pie">
+    <!-- EDITA AQUÍ: datos de contacto -->
+    <p><strong>Dental Alba</strong> · Av. Ejemplo 123, Iztapalapa, CDMX · Tel. 55 0000 0000</p>
+    <p class="pie-nota">Demo ficticia para portafolio: nombre, precios y datos son de ejemplo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
